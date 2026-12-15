@@ -40,3 +40,7 @@ The project uses the Sample Superstore dataset for demonstration and portfolio p
 
 ## Author
 Malgorzata Weber
+
+![Sales & Profitability Analysis](KPI%20Overview.webp)
+
+
