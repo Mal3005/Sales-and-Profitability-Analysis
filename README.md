@@ -33,7 +33,7 @@ The analysis was carried out using Tableau Public.
 ## Dashboard
 View the interactive dashboard on Tableau Public:
 
-[Sales & Profitability Analysis – Tableau Public](https://public.tableau.com/app/profile/ma.gorzata.weber/vizzes)
+[Sales & Profitability Analysis – Interactive Dashboard](https://public.tableau.com/app/profile/ma.gorzata.weber/viz/SalesProfitabilityAnalysis_17971934244140/KPIOverview#2)
 
 ## Dataset
 The project uses the Sample Superstore dataset for demonstration and portfolio purposes.
